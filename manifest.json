@@ -1,0 +1,11 @@
+{
+  "id": "dev.margyt.maskdevtools",
+  "name": "Mask DevTools",
+  "name_ru": "Mask DevTools",
+  "version": "1.0.0",
+  "author": "Mask DevTools",
+  "description": "Browse, export and edit locally cached camera effects.",
+  "description_ru": "Просмотр, экспорт и редактирование локальных файлов эффектов камеры.",
+  "entry": "dev.margyt.masks.MaskDevTools",
+  "min_api": 3
+}
